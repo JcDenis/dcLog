@@ -1,3 +1,8 @@
+dcLog 1.15 - 2026.12.23
+===========================================================
+* [docs] User guide: real components of the log, new screenshots (#5)
+* [change] Say that deleting all logs concerns all blogs
+
 dcLog 1.14 - 2026.11.15
 ===========================================================
 * [compat] Use adminFiltersListsV3 behavior, require Dotclear 2.40
