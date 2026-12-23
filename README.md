@@ -16,7 +16,7 @@ A user guide with screenshots is available in French: [guide d'utilisation](http
 
 ## REQUIREMENTS
 
-* PHP 8.1+
+* PHP 8.2+
 * Dotclear 2.40
 * Dotclear super admin permission
 
