@@ -75,7 +75,7 @@ class Manage
             My::name(),
             Page::jsJson('dcLog_msg', [
                 'confirm_delete_selected_log' => __('Are you sure you want to delete selected logs?'),
-                'confirm_delete_all_log'      => __('Are you sure you want to delete all logs?'),
+                'confirm_delete_all_log'      => __('Are you sure you want to delete all logs, from all blogs?'),
             ]) .
             $current->filter->js((string) My::manageUrl([], '&')) .
             My::jsLoad('backend')

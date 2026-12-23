@@ -24,7 +24,7 @@ L'extension n'a pas de page de configuration : tout se passe sur cette page.
 
 ## Lire la liste
 
-La page affiche tous les logs, du plus récent au plus ancien, avec leur nombre total en haut du tableau.
+La page affiche les logs du blog courant, du plus récent au plus ancien, avec leur nombre total en haut du tableau.
 
 ![Liste des journaux](img/liste-journaux.png)
 
@@ -45,7 +45,7 @@ Cliquez sur **Afficher les filtres et options d'affichage** pour ouvrir les filt
 
 ![Filtres et options d'affichage](img/filtres.png)
 
-Quatre filtres sont disponibles : **Blog**, **Utilisateur** (l'identifiant de la personne), **Composant** et **IP**. Chaque filtre cherche la valeur exacte : `store` trouve les logs des dépôts, mais `stor` ne trouve rien, et `192.168` ne trouve pas les adresses `192.168.1.20`. Les filtres se combinent.
+Quatre filtres sont disponibles : **Blog**, **Utilisateur** (l'identifiant de la personne), **Composant** et **IP**. Chaque filtre cherche la valeur exacte : `store` trouve les logs des dépôts, mais `stor` ne trouve rien, et `192.168` ne trouve pas les adresses `192.168.1.20`. Les filtres se combinent. Pour voir les logs de tous les blogs, écrivez `*` dans le filtre **Blog**.
 
 Les options d'affichage règlent le tri (par date, message, blog, composant, utilisateur ou IP), son ordre (croissant ou décroissant) et le nombre de logs par page.
 
@@ -73,7 +73,7 @@ Une notification confirme la suppression.
 
 Le bouton **Supprimer les logs sélectionnés** reste grisé tant qu'aucune ligne n'est cochée.
 
-Pour tout effacer, cliquez sur **Supprimer tous les journaux (logs)** et confirmez. Cette action vide complètement le journal, même si un filtre est actif.
+Pour tout effacer, cliquez sur **Supprimer tous les journaux (logs)** et confirmez. Cette action vide complètement le journal, pour tous les blogs de l'installation, même si un filtre est actif.
 
 La suppression est définitive et n'a aucune annulation possible.
 
